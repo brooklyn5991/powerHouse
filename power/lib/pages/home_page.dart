@@ -47,7 +47,7 @@ class _HomePageState extends State<HomePage> {
     {'name': 'Towolawi Praise', 'phone': '08121764986', 'image': 'images/Praise.jpg'}
   ],
   11: [
-    {'name': 'Theophilos Adams', 'phone': '08129872640', 'image': 'images/Theo.jpg'}
+    {'name': 'Theophilus Adams', 'phone': '08129872640', 'image': 'images/Theo.jpg'}
   ],
 };
 
