@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'home_page.dart'; // Make sure this file exists
+import 'home_page.dart';
 
 class DutyData extends StatelessWidget {
   const DutyData({super.key});
@@ -15,15 +15,12 @@ class DutyData extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.deepPurple.shade50, // Light purple background
+      backgroundColor: Colors.deepPurple.shade50,
       appBar: AppBar(
         flexibleSpace: Container(
           decoration: BoxDecoration(
             gradient: LinearGradient(
-              colors: [
-                Colors.deepPurple.shade700,
-                Colors.blue.shade500,
-              ],
+              colors: [Colors.deepPurple.shade700, Colors.blue.shade500],
               begin: Alignment.topLeft,
               end: Alignment.bottomRight,
             ),
@@ -35,7 +32,7 @@ class DutyData extends StatelessWidget {
           fontWeight: FontWeight.bold,
           color: Colors.white,
         ),
-        automaticallyImplyLeading: false, // Removes back arrow
+        automaticallyImplyLeading: false,
         actions: [
           PopupMenuButton<String>(
             icon: const Icon(Icons.more_vert, color: Colors.white),
@@ -45,12 +42,12 @@ class DutyData extends StatelessWidget {
                 _navigateHome(context);
               }
             },
-            itemBuilder: (BuildContext context) => <PopupMenuEntry<String>>[
-              const PopupMenuItem<String>(
+            itemBuilder: (BuildContext context) => const [
+              PopupMenuItem<String>(
                 value: 'home',
                 child: Text('Homepage'),
               ),
-              const PopupMenuItem<String>(
+              PopupMenuItem<String>(
                 value: 'logout',
                 child: Text('Logout'),
               ),

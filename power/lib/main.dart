@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
-import 'pages/intro_page.dart';
+import 'pages/intro_page.dart'; // Make sure this path matches your folder structure
 
 void main() {
-  runApp(const MyApp());
+  WidgetsFlutterBinding.ensureInitialized();
+  runApp(
+     const MyApp(),
+    );
 }
 
 class MyApp extends StatelessWidget {
@@ -10,9 +13,9 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return const MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: IntroPage(),
+      home: IntroPage(), // Start at IntroPage
     );
   }
 }
